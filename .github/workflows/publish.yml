@@ -1,5 +1,6 @@
 # Publishes the hempin command-line tool to npm when a GitHub release is published.
-# Needs the repository secret NPM_TOKEN (an npm "automation" token of the hempin npm account).
+# First release: repository secret NPM_TOKEN (a short-lived npm granular token).
+# After that: npm "trusted publisher" for this workflow (no secret at all), then delete NPM_TOKEN.
 name: publish
 on:
   release:
@@ -16,6 +17,7 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@latest # trusted publishing needs npm 11.5.1 or newer
       - run: npm test
       - run: npm publish --provenance --access public
         env:
