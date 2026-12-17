@@ -1,0 +1,20 @@
+{
+  "name": "hempin",
+  "version": "0.1.0",
+  "description": "Industrial hemp facts from your terminal: companies, public tenders, hemp law by country, encyclopedia, events. Uses the free Hemp'in API.",
+  "type": "module",
+  "bin": { "hempin": "bin/hempin.mjs" },
+  "exports": "./bin/hempin.mjs",
+  "files": ["bin/", "openapi.json", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/cli.test.mjs",
+    "live": "node test/live.mjs"
+  },
+  "keywords": ["hemp", "industrial-hemp", "hempcrete", "public-tenders", "procurement", "open-data", "api", "cli", "mcp"],
+  "homepage": "https://hempin.org/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/globalhempservice/hempin-api.git" },
+  "bugs": { "url": "https://github.com/globalhempservice/hempin-api/issues" },
+  "author": "HEMPIN (https://hempin.org)",
+  "license": "MIT"
+}
