@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hempin"
+version = "0.1.0"
+description = "Industrial hemp facts in Python: companies, public tenders, hemp law by country, encyclopedia, events. Uses the free Hemp'in API."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "HEMPIN", email = "support@hempin.org" }]
+keywords = ["hemp", "industrial-hemp", "hempcrete", "public-tenders", "procurement", "open-data", "api", "sdk"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://hempin.org/developers"
+Documentation = "https://hempin.org/developers"
+Source = "https://github.com/globalhempservice/hempin-api"
+Issues = "https://github.com/globalhempservice/hempin-api/issues"
+"API description" = "https://hempin.org/openapi.json"
+
+[tool.setuptools.packages.find]
+where = ["src"]

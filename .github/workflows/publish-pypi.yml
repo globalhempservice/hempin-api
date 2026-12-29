@@ -1,0 +1,26 @@
+# Publishes the Python package (python/) to PyPI when a GitHub release tagged py-v* is published.
+# No token anywhere: PyPI "trusted publishing" checks that the upload comes from this workflow.
+# One-time setup on pypi.org (by the account owner): Publishing > Add a new pending publisher >
+# project hempin, owner globalhempservice, repository hempin-api, workflow publish-pypi.yml, environment pypi.
+name: publish-pypi
+on:
+  release:
+    types: [published]
+jobs:
+  publish:
+    if: startsWith(github.event.release.tag_name, 'py-v')
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write # trusted publishing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover python/tests
+      - run: python -m pip install build && python -m build python
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: python/dist
