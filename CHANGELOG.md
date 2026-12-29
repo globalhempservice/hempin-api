@@ -1,5 +1,9 @@
 # Changelog
 
+## Python 0.1.0 (29 Dec 2026)
+
+- First Python package: `pip install hempin`. Standard library only, the same calls as the command line, `Client.pages()` follows cursors.
+
 ## API v1
 
 - **2026-12-17**: cursor pages (`cursor`, `next_cursor`) on companies, tenders and events;

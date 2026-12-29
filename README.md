@@ -55,6 +55,25 @@ npx hempin --help
 Or install it: `npm install -g hempin`. Node 18 or newer, no dependencies.
 Add `--json` to any command for the raw data, `--cursor <c>` for the next page.
 
+## Python
+
+```sh
+pip install hempin
+```
+
+```python
+import hempin
+
+print(hempin.law("canada")["summary"])
+for c in hempin.companies("insulation", country="FR")["data"]["companies"]:
+    print(c["name"], c["city"])
+for page in hempin.Client().pages("tenders", topic="construction"):
+    print(page["summary"])
+```
+
+Python 3.9 or newer, standard library only. `python -m hempin law FR` for a quick answer.
+Source: [`python/`](python/).
+
 ## Examples
 
 - [`examples/curl.sh`](examples/curl.sh)

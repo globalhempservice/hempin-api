@@ -10,6 +10,7 @@ permissions:
   id-token: write # npm provenance: proves the package was built from this repository
 jobs:
   publish:
+    if: "!startsWith(github.event.release.tag_name, 'py-v')" # py-v* releases are the Python package (publish-pypi.yml)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
