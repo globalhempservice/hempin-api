@@ -1,4 +1,4 @@
-"""hempin: the Hemp'in API in Python. Standard library only, Python 3.9+.
+"""hempin: the Hemp'in API in Python. Standard library only, Python 3.10+.
 
 Reads the same public, read-only data as https://hempin.org/developers.
 No key or account needed.

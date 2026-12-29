@@ -3,7 +3,7 @@
 Industrial hemp facts in Python: hemp companies, open public tenders, hemp law by country,
 the hemp encyclopedia, events, and what the proposed EU Circular Economy Act means for a hemp
 company. The official client for the free [Hemp'in API](https://hempin.org/developers).
-No key, no account, standard library only (Python 3.9+).
+No key, no account, standard library only (Python 3.10+).
 
 ```sh
 pip install hempin

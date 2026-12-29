@@ -71,7 +71,7 @@ for page in hempin.Client().pages("tenders", topic="construction"):
     print(page["summary"])
 ```
 
-Python 3.9 or newer, standard library only. `python -m hempin law FR` for a quick answer.
+Python 3.10 or newer, standard library only. `python -m hempin law FR` for a quick answer.
 Source: [`python/`](python/).
 
 ## Examples
